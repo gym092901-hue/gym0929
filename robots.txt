@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mind.easymoney.kr/sitemap.xml

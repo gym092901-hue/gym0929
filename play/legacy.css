@@ -1,0 +1,15 @@
+/* 기존 6개 테스트 플레이 페이지 보강 스타일 (play.css 위에 얹는다) */
+.hint{font-size:15px;color:var(--muted);line-height:1.65;margin:-6px 0 4px;padding:12px 14px;background:var(--soft);border-radius:14px}
+.result-lead{font-size:17px;font-weight:800;line-height:1.5;letter-spacing:-.01em;margin:4px 0 14px;text-align:left;color:var(--ink)}
+.result .card,.result .meme{text-align:left}
+.card .author{font-size:13.5px;color:var(--muted);margin:-2px 0 8px;font-weight:600}
+.card.evi ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.card.evi li{padding:12px 14px;background:var(--soft);border-radius:12px}
+.card.evi li strong{display:block;font-size:14.5px;font-weight:800;line-height:1.45;margin-bottom:4px}
+.card.evi li span{font-size:13.5px;color:var(--muted);line-height:1.55;display:block;font-weight:500}
+.card.related .rel-title{font-size:15.5px;font-weight:800;margin:0 0 4px}
+.card.related .rel-reason{font-size:14px;color:var(--muted);margin:0;line-height:1.6}
+.card .disclosure{font-size:11.5px;color:var(--muted);margin:8px 0 0;line-height:1.5;font-weight:500}
+.book .btn{margin-top:12px}
+.result .result-title h2{font-size:29px}
+@media (min-width:600px){.result-lead{font-size:18px}}
